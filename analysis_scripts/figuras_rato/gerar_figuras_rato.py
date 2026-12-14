@@ -4,8 +4,10 @@ Mesmo padrao visual da entrega anterior (6,3 in, 600 dpi, YlGnBu). Nenhum dado d
 Os receptores de docking que so existem como estrutura humana (ou de camundongo) aparecem marcados (H / M); R = estrutura de rato.
 Fig1 alvos + rede + Reactome (rato) com associacao prostatica; Fig2 top 10 + alvo x associacao com prostata;
 Fig3 sensibilidade ao corte Top K + posicao dos alvos do eixo androgenico no ranking; Fig4 redocking/docking; Fig5 dinamica molecular (AR de rato)."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, glob
-sys.path.insert(0, os.path.join(r"C:\Users\Olympo\Desktop\Ana\codigo\figuras"))
+sys.path.insert(0, os.path.join(os.path.join(HERE, "..", "figuras")))
 import acommon
 from acommon import *
 import pandas as pd

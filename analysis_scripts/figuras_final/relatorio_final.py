@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """Relatorio final: analise-base (turkesterona, rato, prostata) com o Reactome novo integrado. Gera o .docx em Entrega_final_turkesterona_rato_prostata."""
 import os
+HERE = os.path.dirname(os.path.abspath(__file__))
+import os
 import numpy as np, pandas as pd
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -8,8 +10,8 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-BASE = r"C:\Users\Olympo\Desktop\Ana"
-ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = r"C:\Users\Olympo\AppData\Local\Temp\claude\s\050986121250\scratchpad\figpng"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
+ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = os.environ.get("FIG_PNG_DIR", os.path.join(BASE, "figpng"))
 R3, DK, SUP = (os.path.join(BASE, d) for d in ("03_Rede_Reactome", "04_Docking", "08_Material_suplementar"))
 
 res = pd.read_csv(os.path.join(DK, "resumo_docking_por_receptor.csv")).set_index("gene")

@@ -3,8 +3,10 @@
 (cartoon translucido, residuos do bolso coloridos por tipo, superficie do bolso; turquesterona em laranja, ligante cristalografico em cinza).
 Melhor modo no sitio; se nenhum modo ocupa o sitio, mostra-se o melhor modo em qualquer lugar da caixa, marcado como 'outside the site' (mesmo criterio da figura antiga).
 Uso: python fig7_poses.py render   (PyMOL, gera os paineis)    |    python fig7_poses.py montar   (matplotlib, monta a figura)"""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, glob, json
-sys.path.insert(0, r"C:\Users\Olympo\Desktop\Ana\codigo\figuras")
+sys.path.insert(0, os.path.join(HERE, "..", "figuras"))
 import numpy as np
 from acommon import *
 S = os.path.join(BASE, "codigo", "docking", "estudos", "ecdisteroides_dht_prostata")

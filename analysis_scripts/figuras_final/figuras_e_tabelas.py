@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """Documento 'figure and tables.docx': figuras e tabelas com titulos e legendas (ingles), versao final turkesterona/rato/prostata."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys
-sys.stdout.reconfigure(encoding="utf-8"); sys.path.insert(0, r"C:\Users\Olympo\Desktop\Ana\codigo\figuras")
+sys.stdout.reconfigure(encoding="utf-8"); sys.path.insert(0, os.path.join(HERE, "..", "figuras"))
 import pandas as pd, numpy as np
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -9,7 +11,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 from acommon import cls
-BASE = r"C:\Users\Olympo\Desktop\Ana"; ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = r"C:\Users\Olympo\AppData\Local\Temp\claude\s\050986121250\scratchpad\figpng"; RT = os.path.join(BASE, "Reactome_turkesterona_prostata", "Tabelas")
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd()); ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = os.environ.get("FIG_PNG_DIR", os.path.join(BASE, "figpng")); RT = os.path.join(BASE, "Reactome_turkesterona_prostata", "Tabelas")
 top = pd.read_csv(os.path.join(BASE, "03_Rede_Reactome", "top25_targets_annotated.csv")); top = top[(top.compound == "TUR") & (top.species == "Rattus_norvegicus")].sort_values("rank")
 red = pd.read_csv(os.path.join(BASE, "08_Material_suplementar", "TabS_redocking_validacao.csv"))
 dk = pd.read_csv(os.path.join(BASE, "04_Docking", "resumo_docking_por_receptor.csv"))

@@ -2,9 +2,11 @@
 """Entrega final: analise-base (rato, turkesterona, prostata) + Reactome novo integrado. Pasta nova; nao altera as entregas anteriores.
 Fig1 (A alvos, B rede; o painel C de Reactome antigo saiu) | Fig2 (A top10, B prob x prostata, C enriquecimento de genes de prostata)
 Fig3 Reactome vias x genes | Fig4 Reactome androgenio/esteroides + robustez + posicao dos genes do eixo | Fig5 docking, Fig6 poses, Fig7 dinamica (copiadas; dinamica e docking renumeradas)."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, shutil, glob
 sys.stdout.reconfigure(encoding="utf-8")
-BASE = r"C:\Users\Olympo\Desktop\Ana"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
 FINAL = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FF = os.path.join(FINAL, "Figuras"); os.makedirs(FF, exist_ok=True)
 OLDF = os.path.join(BASE, "Entrega_turquesterona_rato_prostata", "Figuras")
 sys.path.insert(0, os.path.join(BASE, "codigo", "figuras")); sys.path.insert(0, os.path.join(BASE, "codigo", "figuras_final"))

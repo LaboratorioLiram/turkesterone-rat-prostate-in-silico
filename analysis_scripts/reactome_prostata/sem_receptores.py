@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """Teste de robustez: o enriquecimento do Reactome (Top 25, rato) se mantem sem o AR e sem os outros receptores de esteroides?"""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, time
 import pandas as pd, requests
 sys.stdout.reconfigure(encoding="utf-8")
-BASE = r"C:\Users\Olympo\Desktop\Ana"; TAB = os.path.join(BASE, "Reactome_turkesterona_prostata", "Tabelas")
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd()); TAB = os.path.join(BASE, "Reactome_turkesterona_prostata", "Tabelas")
 stp = pd.read_csv(os.path.join(BASE, "02_STP", "STP_TUR_Rattus_norvegicus.tsv"), sep="\t", dtype={"uniprot": str}).sort_values("rank").head(25)
 CASES = [("Todos os 25 alvos", []), ("Sem o Ar", ["Ar"]), ("Sem Ar e Pgr", ["Ar", "Pgr"]), ("Sem Ar, Pgr, Nr3c1 e Nr3c2", ["Ar", "Pgr", "Nr3c1", "Nr3c2"]), ("Sem os 4 e sem Nr4a2", ["Ar", "Pgr", "Nr3c1", "Nr3c2", "Nr4a2"])]
 rows = []

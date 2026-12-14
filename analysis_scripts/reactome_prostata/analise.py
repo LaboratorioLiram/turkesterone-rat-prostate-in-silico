@@ -3,12 +3,14 @@
 1) Reactome (Analysis Service, sem projecao para humano, sem interatores) para os Top 25 e Top 50 alvos previstos no rato;
 2) TODAS as vias com algum acerto (nao so as significativas), com o genes encontrados e a categoria de topo da hierarquia;
 3) painel de vias de androgenio/esteroides/AR; 4) associacao dos genes com prostata (Open Targets) e teste de enriquecimento."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, re, json, time, sys
 sys.stdout.reconfigure(encoding="utf-8")
 import numpy as np, pandas as pd, requests
 from scipy.stats import hypergeom, fisher_exact
 
-BASE = r"C:\Users\Olympo\Desktop\Ana"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
 OUT = os.path.join(BASE, "Reactome_turkesterona_prostata"); TAB = os.path.join(OUT, "Tabelas"); os.makedirs(TAB, exist_ok=True)
 stp = pd.read_csv(os.path.join(BASE, "02_STP", "STP_TUR_Rattus_norvegicus.tsv"), sep="\t", dtype={"uniprot": str}).sort_values("rank").reset_index(drop=True)
 ot = json.load(open(os.path.join(BASE, "08_Material_suplementar", "OpenTargets_prostate_scores.json")))

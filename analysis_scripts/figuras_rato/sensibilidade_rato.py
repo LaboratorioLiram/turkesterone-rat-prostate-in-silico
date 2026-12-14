@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 """Sensibilidade do enriquecimento (Reactome) ao corte Top K, so turkesterona em rato."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, importlib.util
 import pandas as pd
-BASE = r"C:\Users\Olympo\Desktop\Ana"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
 spec = importlib.util.spec_from_file_location("rede", os.path.join(BASE, "codigo", "03_rede_reactome.py")); rede = importlib.util.module_from_spec(spec); spec.loader.exec_module(rede)
 d = pd.read_csv(os.path.join(BASE, "02_STP", "STP_TUR_Rattus_norvegicus.tsv"), sep="\t", dtype={"uniprot": str}).sort_values("rank")
 rows = []

@@ -3,12 +3,14 @@
 tamanho real da pagina (6,3 in = 16 cm de largura), fontes de 6,8 a 8,6 pt, mapa YlGnBu, letras de painel em negrito, 600 dpi (PNG, PDF e TIFF-LZW).
 Moleculas: turquesterona (TUR) + referencias DHT e testosterona + ligante cristalografico. A 20-hidroxiecdisona NAO aparece em nenhuma figura."""
 import os
+HERE = os.path.dirname(os.path.abspath(__file__))
+import os
 import numpy as np
 import matplotlib as mpl; mpl.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
-BASE = r"C:\Users\Olympo\Desktop\Ana"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
 R3, DK, MDD, SUP = (os.path.join(BASE, d) for d in ("03_Rede_Reactome", "04_Docking", "05_Dinamica_molecular", "08_Material_suplementar"))
 OUT = os.path.join(BASE, "07_Figuras"); os.makedirs(OUT, exist_ok=True)
 

@@ -2,8 +2,10 @@
 """Figuras da analise de Reactome da turkesterona (rato) com foco na prostata. Pasta propria: nao altera nenhuma figura ja entregue.
 Fig R1: vias significativas (Top 25) x genes, com a cor do gene = associacao com cancer de prostata (Open Targets).
 Fig R2: (A) painel de vias de androgenio/esteroides em Top 25 e Top 50; (B) genes ligados a prostata entre os alvos previstos; (C) o sinal sem o AR e sem os outros receptores."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys
-sys.path.insert(0, r"C:\Users\Olympo\Desktop\Ana\codigo\figuras")
+sys.path.insert(0, os.path.join(HERE, "..", "figuras"))
 import acommon
 from acommon import *
 import pandas as pd

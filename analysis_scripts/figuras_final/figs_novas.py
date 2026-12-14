@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """Figuras redesenhadas para a versao final: Fig5 (validacao do protocolo + conservacao do bolso), Fig6 (docking), Fig8 (dinamica molecular)."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys, glob
-sys.path.insert(0, r"C:\Users\Olympo\Desktop\Ana\codigo\figuras")
+sys.path.insert(0, os.path.join(HERE, "..", "figuras"))
 import acommon
 from acommon import *
 import pandas as pd

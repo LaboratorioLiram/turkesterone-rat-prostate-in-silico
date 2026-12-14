@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """Relatorio em linguagem direta: turkesterona, rato, prostata. Gera o .docx na pasta Entrega_turquesterona_rato_prostata."""
 import os
+HERE = os.path.dirname(os.path.abspath(__file__))
+import os
 import numpy as np, pandas as pd
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -8,7 +10,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-BASE = r"C:\Users\Olympo\Desktop\Ana"
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd())
 ENT = os.path.join(BASE, "Entrega_turquesterona_rato_prostata"); FIG = os.path.join(ENT, "Figuras")
 R3, DK, SUP = (os.path.join(BASE, d) for d in ("03_Rede_Reactome", "04_Docking", "08_Material_suplementar"))
 

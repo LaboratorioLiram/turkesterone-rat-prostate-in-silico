@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 """Relatorio curto da analise de Reactome (turkesterona, rato, prostata). Pasta propria."""
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import os, sys
 import numpy as np, pandas as pd
 from docx import Document
@@ -8,7 +10,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-BASE = r"C:\Users\Olympo\Desktop\Ana"; ROOT = os.path.join(BASE, "Reactome_turkesterona_prostata"); TAB = os.path.join(ROOT, "Tabelas"); FIG = os.path.join(ROOT, "Figuras")
+BASE = os.environ.get("PROJECT_ROOT", os.getcwd()); ROOT = os.path.join(BASE, "Reactome_turkesterona_prostata"); TAB = os.path.join(ROOT, "Tabelas"); FIG = os.path.join(ROOT, "Figuras")
 pan = pd.read_csv(os.path.join(TAB, "painel_vias_androgenio_prostata.csv"))
 enr = pd.read_csv(os.path.join(TAB, "enriquecimento_genes_prostata.csv"))
 rob = pd.read_csv(os.path.join(TAB, "robustez_sem_receptores.csv"))
