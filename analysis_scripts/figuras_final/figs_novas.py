@@ -51,7 +51,7 @@ def fig5_validacao():
         axb.text(v - 3 if v > 60 else v + 3, i, txt, ha="right" if v > 60 else "left", va="center", fontsize=F2 - 1.0, color="white" if v >= 99.9 else INK, zorder=4)
     axb.set_yticks([]); axb.set_xticks([0, 50, 100]); axb.set_xlabel("Identical pocket residues (%)", fontsize=F2)
     for s_ in ("top", "right", "left"): axb.spines[s_].set_visible(False)
-    ftext(fig, 0.05, T + ng * RP + 0.52, wrap("(A) Green = validated (≤ 2.0 Å), red = not validated (both PPARG structures). Structure species in brackets: R = rat, M = mouse, H = human orthologue (no rat structure with a ligand in the site was available). (B) Residues of the orthosteric pocket (5 Å around the crystal ligand) that are identical in the rat orthologue, as n identical / n pocket residues; the rat AR structure is the reference (hatched).", 118), fontsize=F2 - 0.5, color=INK2, linespacing=0.98)
+    ftext(fig, 0.05, T + ng * RP + 0.52, wrap("(A) Green = validated (≤ 2.0 Å), red = not validated (both PPARG structures). Structure species in brackets: R = rat, M = mouse, H = human orthologue (no rat structure with a ligand in the site was available). (B) Residues of the orthosteric pocket (any atom within 4.5 Å of the crystal ligand) that are identical in the rat orthologue, as n identical / n pocket residues; the rat AR structure is the reference (hatched).", 118), fontsize=F2 - 0.5, color=INK2, linespacing=0.98)
     save(fig, "Fig5_validacao_redocking_e_bolso")
 
 # ------------------------------------------------------------------ Fig 6

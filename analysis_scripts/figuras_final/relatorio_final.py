@@ -9,7 +9,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 BASE = r"C:\Users\Olympo\Desktop\Ana"
-ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = os.path.join(ENT, "Figuras")
+ENT = os.path.join(BASE, "Entrega_final_turkesterona_rato_prostata"); FIG = r"C:\Users\Olympo\AppData\Local\Temp\claude\s\050986121250\scratchpad\figpng"
 R3, DK, SUP = (os.path.join(BASE, d) for d in ("03_Rede_Reactome", "04_Docking", "08_Material_suplementar"))
 
 res = pd.read_csv(os.path.join(DK, "resumo_docking_por_receptor.csv")).set_index("gene")
@@ -166,7 +166,7 @@ for g in ["Ar", "Ar-2QPY", "Esr1", "Esr2", "Nr3c1", "Nr3c2", "Pgr", "Hsd11b1", "
     rows.append([nome[g], sp, f"{c(r.TUR_pct_modes_in_site,0)}%", tur, f"{c(r.DHT_pct_modes_in_site,0)}%", f"−{c(abs(r.ref_best))}"])
 table(["Receptor / enzima", "Estr.", "Turkesterona: modos no sítio", "Turkesterona: melhor escore", "DHT: modos no sítio", "Ligante natural: escore"], rows, widths=[4.4, 1.2, 3.1, 3.0, 2.4, 2.9], font=9)
 P("Estr. = espécie da estrutura (R rato, M camundongo, H ortólogo humano). Escores em kcal/mol; mais negativo = melhor; – = nenhum modo ocupou o sítio. Diferenças menores que 2 a 3 kcal/mol não devem ser interpretadas, e escores só se comparam dentro do mesmo receptor.", italic=True, size=9.5)
-P("A leitura é simples. Nos receptores de esteroides, a turkesterona não entrou em nenhum modo, e a DHT e a testosterona entraram em quase todos; ou seja, o método sabe reconhecer um esteroide pequeno e liso, e a turkesterona, com sua cadeia lateral cheia de oxigênio, não cabe no bolso fechado do AR. Nas enzimas, o quadro é outro: na HSD11B1 ela entrou em 86% dos modos, com 7 contatos em comum com o ligante natural; na CYP17A1, em 37%; e na SHBG, em 83%, mas 3,8 kcal/mol pior que a DHT. Na CYP19A1 o único modo que ocupa o sítio tem escore de −0,75 kcal/mol, que não é ligação. Com a função Vinardo, o AR e o ERβ continuaram sem nenhum modo; já a HSD11B1 caiu para 31%, a CYP17A1 para 10% e a SHBG para 38%, o que mostra que essas poses são menos firmes.")
+P("A leitura é simples. Nos receptores de esteroides, a turkesterona não entrou em nenhum modo, e a DHT e a testosterona entraram em quase todos; ou seja, o método sabe reconhecer um esteroide pequeno e liso, e a turkesterona, com sua cadeia lateral cheia de oxigênio, não cabe no bolso fechado do AR. Nas enzimas, o quadro é outro: na HSD11B1 ela entrou em 86% dos modos, com 7 contatos em comum com o ligante natural; na CYP17A1, em 37%; e na SHBG, em 83%, mas 3,8 kcal/mol pior que a DHT. Na CYP19A1 o programa devolveu só 13 modos, 5 deles no sítio, e o melhor tem escore de −0,75 kcal/mol, que não é ligação (os 38% da Figura 6 vêm desse total pequeno). Com a função Vinardo, o AR e o ERβ continuaram sem nenhum modo; já a HSD11B1 caiu para 31%, a CYP17A1 para 10% e a SHBG para 38%, o que mostra que essas poses são menos firmes.")
 figure("Fig6_docking_Vina_Vinardo.png", "Figura 6. Docking com o Vina (A) e percentual de modos dentro do sítio (B); conferência com a função Vinardo (C) e comparação dos modos da turkesterona dentro do sítio nas duas funções (D).", 14.6)
 figure("Fig7_poses_docking_rato.png", "Figura 7. Melhor pose da turkesterona (laranja) contra o ligante cristalográfico (cinza). No AR nenhum modo ocupa o sítio, então a figura mostra o melhor modo em qualquer lugar da caixa; na HSD11B1 a turkesterona ocupa o sítio do corticosterona.", 15.2)
 
@@ -232,9 +232,9 @@ table(["Termo", "O que quer dizer"], [
 
 H("9. Onde está cada coisa")
 B([
- "Figuras (PNG, PDF e TIFF a 600 dpi) e legendas em inglês: Figuras/ e Legendas_figuras.md. Tabelas do Reactome: Tabelas_Reactome/.",
+ "Figuras (TIFF a 600 dpi): pasta Figuras. Legendas e tabelas em inglês: figure and tables.docx. Tabelas do Reactome: pasta Tabelas Reactome.",
  "Scripts: codigo/figuras_final (figuras e relatório finais), codigo/figuras_rato (base) e codigo/reactome_prostata (análise de Reactome).",
  "Dados de entrada: pastas 01_ADMET, 02_STP, 03_Rede_Reactome, 04_Docking, 05_Dinamica_molecular e 08_Material_suplementar. Elas ainda contêm as linhas da 20-hidroxiecdisona e do humano, que este relatório e as figuras não usam.",
  "O registro original das hipóteses (06_Hipoteses_e_integracao) foi mantido como foi escrito, com as duas moléculas.",
 ])
-out = os.path.join(ENT, "RELATORIO_turkesterona_rato_prostata_final.docx"); doc.save(out); print("salvo", out)
+out = os.path.join(ENT, "Relatório.docx"); doc.save(out); print("salvo", out)
