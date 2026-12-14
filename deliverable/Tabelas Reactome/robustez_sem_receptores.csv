@@ -1,0 +1,6 @@
+﻿cenario,alvos,NR_encontrados,NR_fdr,vias_significativas,melhor_via,melhor_fdr
+Todos os 25 alvos,25,5,2.00530748160066e-05,14,Nuclear Receptor transcription pathway,2.00530748160066e-05
+Sem o Ar,24,4,0.0007630598306558323,10,Nuclear Receptor transcription pathway,0.0007630598306558323
+Sem Ar e Pgr,23,3,0.024586854048495255,9,Nuclear Receptor transcription pathway,0.024586854048495255
+"Sem Ar, Pgr, Nr3c1 e Nr3c2",21,1,0.1017051429709358,8,Prostanoid ligand receptors,0.0330602912217437
+Sem os 4 e sem Nr4a2,20,0,,8,Prostanoid ligand receptors,0.027669938518407378

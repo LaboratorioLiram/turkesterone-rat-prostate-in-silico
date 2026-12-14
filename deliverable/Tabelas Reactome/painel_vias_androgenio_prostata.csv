@@ -1,0 +1,12 @@
+﻿via,found_25,total_25,fdr_25,genes_25,found_50,total_50,fdr_50,genes_50
+Nuclear receptor transcription,5,52.0,2.00530748160066e-05,Ar;Nr3c1;Nr3c2;Nr4a2;Pgr,7,52,2.544446212504603e-06,Ar;Nr1h2;Nr3c1;Nr3c2;Nr4a2;Pgr;Vdr
+SUMOylation of intracellular receptors,4,36.0,0.00011046002769699026,Ar;Nr3c1;Nr3c2;Pgr,6,36,4.36352357224834e-06,Ar;Nr1h2;Nr3c1;Nr3c2;Pgr;Vdr
+"HSP90 cycle, steroid hormone receptors",4,67.0,0.0008257593715432776,Ar;Nr3c1;Nr3c2;Pgr,4,67,0.005298011336464348,Ar;Nr3c1;Nr3c2;Pgr
+PKN1 → AR genes KLK2/KLK3 (PSA),1,39.0,0.09063674742646233,Ar,1,39,0.18207453132408935,Ar
+Androgen biosynthesis,0,,,,3,30,0.005715560807406095,Cyp17a1;Hsd17b3;Srd5a1
+Metabolism of steroid hormones,1,80.0,0.17738699364095012,Cyp19a1,4,80,0.00788542896950073,Cyp17a1;Cyp19a1;Hsd17b3;Srd5a1
+Metabolism of steroids,4,282.0,0.03636955410025511,Cyp19a1;Cyp51a1;Fdft1;Hmgcr,11,282,1.3893689470911852e-05,Cyp17a1;Cyp19a1;Cyp51a1;Dhcr7;Fdft1;Hmgcr;Hsd17b3;Lss;Sqle;Srd5a1;Vdr
+Estrogen biosynthesis,1,17.0,0.08952214883946796,Cyp19a1,1,17,0.1253292379753549,Cyp19a1
+Estrogen-dependent gene expression,1,84.0,0.18541091711009394,Pgr,1,84,0.3519614319621679,Pgr
+Signaling by nuclear receptors,1,237.0,0.44166832877053874,Pgr,2,237,0.34515461915626555,Nr1h2;Pgr
+Cholesterol biosynthesis,3,81.0,0.01686652206643713,Cyp51a1;Fdft1;Hmgcr,6,81,0.0001542186656871003,Cyp51a1;Dhcr7;Fdft1;Hmgcr;Lss;Sqle

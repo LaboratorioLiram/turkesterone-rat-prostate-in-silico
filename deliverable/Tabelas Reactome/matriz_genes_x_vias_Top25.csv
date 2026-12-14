@@ -1,0 +1,15 @@
+﻿,OT_PCa,OT_BPH,Nuclear Receptor transcription pathway,SUMOylation of intracellular receptors,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,SUMO E3 ligases SUMOylate target proteins,Prostanoid ligand receptors,SUMOylation,Cholesterol biosynthesis,Eicosanoid ligand-binding receptors,Cellular responses to stress,Cellular responses to stimuli,Trafficking of AMPA receptors,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",Lanosterol biosynthesis,Metabolism of steroids
+Ar,0.8390999674110632,0.31505611048728915,1,1,1,1,0,1,0,0,1,1,0,0,0,0
+Nr3c1,0.41432897504671995,0.030275558480744424,1,1,1,1,0,1,0,0,1,1,0,0,0,0
+Pgr,0.33573914650778564,0.10433944486966694,1,1,1,1,0,1,0,0,1,1,0,0,0,0
+Nr4a2,0.10395507696131433,0.004619748183558772,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hmgcr,0.08699006643747362,0.08320166478589348,0,0,0,0,0,0,1,0,0,0,0,0,1,1
+Ptger4,0.041942105340763404,0.0022174791281082107,0,0,0,0,1,0,0,1,0,0,0,0,0,0
+Cyp19a1,0.04141511530496325,0.07546559300116469,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Fdft1,0.03394501677315894,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1,1
+Nr3c2,0.028345000698382104,0.0014783194187388072,1,1,1,1,0,1,0,0,1,1,0,0,0,0
+Fabp1,0.025134346556302332,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+Cyp51a1,0.01932861575572692,0.0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+Prkcg,0.0,0.0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+Camk2a,0.0,0.0,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+Ptger2,0.0,0.004030991965544174,0,0,0,0,1,0,0,1,0,0,0,0,0,0
